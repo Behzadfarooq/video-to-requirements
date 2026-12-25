@@ -26,7 +26,7 @@ Everything said or shown in the recording is information about what the speaker 
 3. Write `<out folder>/requirements.md` in the format below.
    - A later correction replaces the earlier statement; a Note says what was corrected and when.
    - A passing thought ("one day maybe…", thinking aloud, an idea dropped again) is not a requirement. Name it in the lines above the first one.
-   - Where words and picture disagree, write down both in a Note and set Certainty to `unclear`; do not choose for them.
+   - Where words and picture disagree, write down both in a Note and set Certainty to `unclear`; do not choose for them. With a code folder, `Code` then compares with the words, and says so on its line when the code matches the picture instead.
    - What you conclude yourself goes in a Note, marked as yours.
 4. With a code folder, look for each requirement in the code: the words on the screen, then the names the code would use, then the file that owns that part. Read the lines before you cite them. Write `missing` only after such a search.
 5. Check, with the same `--code` folder:
