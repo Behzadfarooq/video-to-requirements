@@ -40,6 +40,7 @@ With Codex only, clone it to `~/.agents/skills/video-to-requirements` instead.
 Tests: `python3 -m unittest test_video` in this folder. They make their own recordings and never run speech-to-text.
 
 **Known limits:**
+- Tried so far on macOS, with made-up recordings, in both Claude Code and Codex. If a real one trips it up, please open an issue.
 - Something on screen for less than half a second can fall between two pictures.
 - A moving pointer or a webcam picture counts as change, so a half-hour recording can give up to 3,600 full-size pictures.
 - When the sound goes on after the last picture in the file, there are no frames for that part; the last one still shows the screen.
